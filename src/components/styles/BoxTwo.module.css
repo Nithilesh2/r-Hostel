@@ -1,0 +1,22 @@
+.body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 2rem;
+    background-color: #535353b2;
+}
+
+.top {
+    width: 100%;
+    text-align: center;
+    margin: 2rem 0;
+    font-size: 2.4rem;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+}
+@media (max-width: 390px){
+    .top{
+        font-size: 1.85rem;
+    }
+}

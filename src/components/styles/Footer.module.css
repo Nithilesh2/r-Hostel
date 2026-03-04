@@ -1,0 +1,110 @@
+.footer {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  padding: 4rem 2rem 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap; 
+}
+
+.section {
+  flex: 1;
+  min-width: 250px; 
+}
+
+.section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.section p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #b0b0b0;
+}
+
+.section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.section ul li {
+  margin-bottom: 0.8rem;
+  font-size: 0.9rem;
+  color: #b0b0b0;
+  cursor: pointer;
+}
+
+.section ul li:hover {
+  color: #ffffff;
+}
+
+.contactItem {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: #b0b0b0;
+}
+
+.socials {
+  display: flex;
+  gap: 10px;
+}
+
+.iconCircle {
+  width: 35px;
+  height: 35px;
+  background-color: #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.iconCircle:hover {
+  background-color: #444;
+}
+
+.bottomBar {
+  max-width: 1200px;
+  margin: 2rem auto 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid #333;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.bottomBar p {
+  font-size: 0.85rem;
+  color: #b0b0b0;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: left;
+  }
+  
+  .bottomBar {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .scrollTop {
+    position: static;
+    margin-top: 1rem;
+  }
+}

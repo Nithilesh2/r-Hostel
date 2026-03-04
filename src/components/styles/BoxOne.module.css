@@ -1,0 +1,47 @@
+.body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 10%;
+    max-width: 1200px;
+}
+
+.oneContainer {
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #ffde59;
+    margin-bottom: 0.5rem;
+}
+
+.twoContainer {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    max-width: 800px;
+    color: white;
+}
+
+.threeContainer {
+    font-size: 1.1rem;
+    font-weight: 300;
+    line-height: 1.6;
+    max-width: 600px;
+    opacity: 0.9;
+    color: white;
+}
+
+@media (max-width: 390px) {
+    .oneContainer {
+        font-size: 1.2rem;
+    }
+    .twoContainer{
+        font-size: 1.7rem;
+    }
+    .threeContainer{
+        font-size: .95rem;
+    }
+}
