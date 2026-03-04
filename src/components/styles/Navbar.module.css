@@ -32,17 +32,17 @@
 }
 
 .navItem {
-    font-weight: 600;
-    font-size: 1.1rem;
+    font-weight: 700;
+    font-size: 1.3rem;
     font-family: 'Poppins', sans-serif;
     cursor: pointer;
-    color: white;
+    color: rgb(0, 0, 0);
     transition: all 0.2s linear;
 }
 
 .navItem:hover {
     opacity: 0.7;
-    color: #004d4d;
+    color: #ffffff;
 }
 
 .menuIcon {
